@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Project - Ordering System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e8f4f8;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #7f8c8d;
+        }
+        hr {
+            border: none;
+            border-top: 3px solid #3498db;
+            margin: 30px 0;
+        }
+        p {
+            text-align: justify;
+            color: #555;
+        }
+        ul {
+            background-color: #f8f9fa;
+            padding: 20px 40px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        ul li {
+            margin: 10px 0;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        table thead {
+            background-color: #3498db;
+            color: white;
+        }
+        table th, table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        table tbody tr:hover {
+            background-color: #f1f1f1;
+        }
+        table tbody tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #34495e;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .back-link:hover {
+            background-color: #2c3e50;
+        }
+        .problem-section {
+            background-color: #fff3cd;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        .solution-section {
+            background-color: #d4edda;
+            padding: 20px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Student Ordering System</h1>
+        <p style="text-align: center; color: #7f8c8d; font-style: italic;">Revolutionizing Campus Food Service</p>
+        
+        <hr>
+
+        <h2>Project Overview</h2>
+        <p>
+            The Student Ordering System is an innovative web-based application designed to transform 
+            the way students access food services on campus. This project addresses a critical issue 
+            that affects the daily lives of students: the inefficiency and time waste associated with 
+            long queues at campus cafeterias and food outlets.
+        </p>
+
+        <hr>
+
+        <div class="problem-section">
+            <h2>The Problem</h2>
+            <p>
+                Students at our school face a significant challenge during break times and lunch hours. 
+                Long queues at food outlets result in:
+            </p>
+            <ul>
+                <li>Wasted time standing in lines instead of relaxing or studying</li>
+                <li>Reduced break time, causing students to rush their meals</li>
+                <li>Missed classes when queues take longer than expected</li>
+                <li>Frustration and stress during already busy academic schedules</li>
+                <li>Overcrowding at food outlets during peak hours</li>
+            </ul>
+        </div>
+
+        <div class="solution-section">
+            <h2>Our Solution</h2>
+            <p>
+                The Student Ordering System provides a digital platform that allows students to:
+            </p>
+            <ul>
+                <li>Browse the menu and place orders directly from their smartphones or computers</li>
+                <li>Order food while still in class, before break time begins</li>
+                <li>Receive notifications when their order is ready for pickup</li>
+                <li>Save time by avoiding long queues entirely</li>
+                <li>Make informed choices by viewing complete menu information and pricing</li>
+                <li>Track their order status in real-time</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <h2>Project Objectives</h2>
+        <p>Our team has established the following key objectives for this project:</p>
+        <ul>
+            <li><strong>Efficiency:</strong> Reduce average wait time for food orders by at least 70%</li>
+            <li><strong>User Experience:</strong> Create an intuitive, user-friendly interface accessible to all students</li>
+            <li><strong>Reliability:</strong> Develop a robust system that can handle peak-hour traffic</li>
+            <li><strong>Integration:</strong> Seamlessly integrate with existing campus payment systems</li>
+            <li><strong>Scalability:</strong> Design the system to accommodate future expansion to multiple outlets</li>
+            <li><strong>Analytics:</strong> Provide vendors with data insights to optimize menu offerings and preparation times</li>
+        </ul>
+
+        <hr>
+
+        <h2>Key Features</h2>
+        <ul>
+            <li>Real-time menu browsing with prices and availability status</li>
+            <li>Secure online ordering and payment processing</li>
+            <li>Order tracking and notification system</li>
+            <li>User accounts with order history and favorites</li>
+            <li>Estimated preparation time display</li>
+            <li>Rating and review system for menu items</li>
+            <li>Admin dashboard for vendors to manage orders and menu items</li>
+        </ul>
+
+        <hr>
+
+        <h2>Technology Stack</h2>
+        <p>Our project leverages modern web technologies to ensure performance and reliability:</p>
+        <ul>
+            <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (React Framework)</li>
+            <li><strong>Backend:</strong> PHP/Java for server-side logic</li>
+            <li><strong>Database:</strong> MySQL for data storage</li>
+            <li><strong>Server:</strong> Apache/Tomcat web servers</li>
+            <li><strong>Additional Tools:</strong> AJAX for real-time updates, Bootstrap for responsive design</li>
+        </ul>
+
+        <hr>
+
+        <h2>Team Members</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Student Number</th>
+                    <th>Role</th>
+                    <th>Responsibilities</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Thabo Mkhize</td>
+                    <td>230349277</td>
+                    <td>Project Leader & Backend Developer</td>
+                    <td>System architecture, server-side development, database design</td>
+                </tr>
+                <tr>
+                    <td>Sipho Ndlovu</td>
+                    <td>230345678</td>
+                    <td>Frontend Developer</td>
+                    <td>User interface design, responsive layouts, client-side scripting</td>
+                </tr>
+                <tr>
+                    <td>Zanele Dlamini</td>
+                    <td>230356789</td>
+                    <td>Database Administrator</td>
+                    <td>Database optimization, data security, backup strategies</td>
+                </tr>
+                <tr>
+                    <td>Lungile Khumalo</td>
+                    <td>230367890</td>
+                    <td>Quality Assurance & Testing</td>
+                    <td>System testing, bug identification, user acceptance testing</td>
+                </tr>
+                <tr>
+                    <td>Nomvula Zulu</td>
+                    <td>230378901</td>
+                    <td>UI/UX Designer</td>
+                    <td>User experience design, interface mockups, usability testing</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <h2>Expected Impact</h2>
+        <p>
+            Upon successful implementation, the Student Ordering System will significantly improve 
+            the campus dining experience. Students will reclaim valuable time, food vendors will 
+            operate more efficiently, and the overall campus environment will benefit from reduced 
+            congestion during peak hours. This project demonstrates how technology can solve real-world 
+            problems and improve quality of life in educational settings.
+        </p>
+
+        <hr>
+
+        <div style="text-align: center;">
+            <a href="230349277.html" class="back-link">← Back to Portfolio</a>
+        </div>
+    </div>
+</body>
+</html>
